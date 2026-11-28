@@ -26,7 +26,7 @@ web development and database management.
 - Complaint Management System
 - NLP SMS Spam Detection System
 - Deep Sea Monitoring
-- Ocean Pulse
+  | 🎓 | [**Student Management System**](https://github.com/niya2005/student-management-system) — PHP and MySQL based web application for managing student information. |
 
 ### 💼 Internship Experience
 
